@@ -96,4 +96,25 @@
   width: 1200px;
   max-width: 97%;
   margin: 0 auto;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.main-content {
+  width: 1366px;
+  height: 745px;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+@media screen and (max-width: 1366px) {
+  .main-content {
+    width: 100%;
+    background-position: center 100px;
+  }
+}
+#section-2 {
+  height: 568px;
 }/*# sourceMappingURL=style.css.map */
