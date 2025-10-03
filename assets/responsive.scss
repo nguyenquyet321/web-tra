@@ -1,0 +1,112 @@
+@media (min-width: 760px) and (max-width: 1024px) {
+     .wide {
+        max-width: 100%;
+    }
+     .wide2 {
+        max-width: 90%;
+    }
+    .container_7 {
+           .video1 {
+              .video1_item  {
+                  .video1_conten  {
+                      .right  {
+                          h3  {
+                            font-size: 34px;
+                            }
+                            p {
+                                width: 72%;
+                            }
+                        }
+                    }
+                }
+            }
+        } 
+
+}
+@media (max-width: 759px) { 
+       .wide2 {
+        max-width: 90%;
+    }
+    .wide {
+       max-width: 100%;
+    }
+     .container_7 {
+            padding: 10px 0;
+            gap: 10px;
+           .video1 {
+               &:last-child {
+                 .video1_item {
+                  height: 100px;
+
+                  .video1_conten  {
+
+                    .left {
+                        padding-right: 16px;
+                    }
+                      .right  {
+                        padding-left: 16px;
+                        span {
+                            font-size: 6px;
+                        }
+                          h3  {
+                            font-size: 12px;
+                            }
+                            p {
+                            font-size: 6px;
+                                margin-top: 0;
+                                width: 72%;
+                            }
+                        }
+                    }
+                 }
+               }
+              .video1_item  {
+                  height: 100px;
+                  .video1_conten  {
+
+                    .left {
+                        padding-left: 16px;
+                    }
+                      .right  {
+                        padding-right: 16px;
+                        span {
+                            font-size: 6px;
+                        }
+                          h3  {
+                            font-size: 12px;
+                            }
+                            p {
+                            font-size: 6px;
+                                margin-top: 0;
+                                width: 72%;
+                            }
+                        }
+                    }
+                }
+            }
+        } 
+
+}
+@media (min-width: 1025px) and (max-width: 1280px) {
+        .wide{
+        max-width: 100%;
+    }
+    .wide2 {
+        max-width: 88%;
+    }
+
+    .container_7 {
+           .video1 {
+              .video1_item  {
+                  .video1_conten  {
+                      .right  {
+                          h3  {
+                            font-size: 50px;
+                            }
+                        }
+                    }
+                }
+            }
+        }     
+
+}

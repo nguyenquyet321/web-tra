@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" id="customViewport">
+    <title>WEB TRÀ GỐC Backup 3</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./appjs/main.js">
+    <link rel="stylesheet" href="./assets/style.css">
+    <link rel="stylesheet" href="./assets/responsive.css">
+    <style>
+        body {
+            overflow-x: hidden;
+        }
+
+        body[data-size="laptop"] .wide.video1, body[data-size="mobile"] .wide.video1, body[data-size="tablet"] .wide.video1 {
+            width: 100%;
+        }
+
+        body[data-size="laptop"] .wide, body[data-size="mobile"] .wide, body[data-size="tablet"] .wide {
+            width: 100%;
+        }
+
+        body[data-size="tablet"] #section-1 h2, body[data-size="mobile"] #section-1 h2{
+            font-size: 3.7rem;
+        }
+        body[data-size="tablet"] #section-1 p, body[data-size="mobile"] #section-1 p{
+            font-size: 0.7rem;
+        }
+        .main-content {
+            width: 1366px;
+            height: 745px;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+
+        @media screen and (max-width: 1366px) {
+            .main-content {
+                width: 100%;
+                background-position: center 100px;
+            }
+        }
+
+        #section-2 {
+            height: 568px;
+        }
+    </style>
+</head>
+
+<body class="text-[#f9f4e8;] text-[#f9f4e8;] font-roboto">
+<header class="relative w-full md:h-[768px] overflow-hidden h-[220px]">
+    <video class="absolute top-1/2 left-1/2 w-auto min-w-full min-h-full -translate-x-1/2 -translate-y-1/2 video-bg"
+           autoplay muted loop playsinline>
+        <source src="./assets/video/videoHeader.mp4" type="video/mp4">
+        Trình duyệt của bạn không hỗ trợ video.
+    </video>
+    <div class="absolute inset-0"></div>
+
+    <div class="relative flex flex-col justify-between h-full  wide2 mx-auto">
+        <div class="flex flex-row justify-between items-start md:pt-12 pt-2">
+            <div class="flex text-[#f9f4e8;]">
+                <a href="#">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                         stroke="currentColor" class="xl:w-6 xl:h-6 md:mr-6 mr-1 md:w-8 md:h-8 md:mr-8 w-2">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                              d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/>
+                    </svg>
+                </a>
+                <a href="#" class="flex items-center sm:text-sm md:text-base text-[4px]">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                         stroke="currentColor" class="xl:w-5 xl:h-5 md:w-6 md:h-6 mr-1 md:mr-2 w-1">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 0 0 8.716-6.747M12 21a9.004
+                 9.004 0 0 1-8.716-6.747M12 21c2.485 0 4.5-4.03 
+                 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 
+                 3 12 3m0 0a8.997 8.997 0 0 1 7.843 4.582M12 3a8.997 
+                 8.997 0 0 0-7.843 4.582"/>
+                    </svg>
+                    VIE
+                </a>
+            </div>
+            <div class="flex text-[#f9f4e8;]">
+                <a href="#" class="flex flex-col items-center sm:text-sm md:text-base w-[78px]">
+                    <img class="w-[20px] sm:w-[20px] md:w-[30px] xl:w-[90px]" src="./assets/Img/logo.png" alt="logo">
+                    <span class="text-[0.3rem] sm:w-[0.4rem] md:w-[0.6rem] sm:text-xs md:text-sm mb-0 md:mb-0">Dragon Tea</span>
+                    <span class="text-[0.3rem] sm:text-xs md:text-sm mb-0 md:mb-0">Suoi Giang</span>
+                </a>
+            </div>
+            <div class="flex text-[#f9f4e8;]">
+                <a href="#">
+                    <svg class="w-[10px] sm:w-[16px] md:w-[25px] w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none"
+                         viewBox="0 0 24 24" stroke-width="1.5"
+                         stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                              d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 105.64 5.64a7.5 7.5 0 0011.01 11.01z"/>
+                    </svg>
+                </a>
+                <a href="#" class="flex items-center sm:text-sm md:text-base mx-1 h-6">
+                    <svg class="w-[10px] sm:w-[16px] md:w-[25px]" xmlns="http://www.w3.org/2000/svg" fill="none"
+                         viewBox="0 0 24 24" stroke-width="1.5"
+                         stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                              d="M15.75 6.75a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.5 20.25a8.25 8.25 0 1115 0H4.5z"/>
+                    </svg>
+                </a>
+                <a href="#" class="flex items-center sm:text-sm md:text-base">
+                    <svg class="w-[10px] sm:w-[16px] md:w-[25px] w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none"
+                         viewBox="0 0 24 24" stroke-width="1.5"
+                         stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                              d="M16.5 9.75V6a4.5 4.5 0 10-9 0v3.75m-3 0h15m-1.5 0V18A2.25 2.25 0 0115.75 20.25H8.25A2.25 2.25 0 016 18V9.75h12z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <div class="flex flex-row justify-between pb-12">
+            <div class="w-[60%] z-10 flex flex-col items-start md:justify-center justify-end h-full text-left text-[#f9f4e8;] md:w-[60%]">
+                <p class="text-[0.2rem] sm:text-[0.4rem] md:text-[0.6rem] md:mb-1">Trà vụ đặc biệt 2025 #01</p>
+                <h3 class="text-[9px] sm:text-xl md:text-3xl font-bold md:mb-1 uppercase">
+                    trà vụ xuân <span class="text-[rgb(114,7,6)]">2025</span>
+                </h3>
+                <p class="text-[5px] sm:text-sm mb-1 md:mb-6 leading-tight text-justify leading-none">
+                    Vụ trà xuân 2025 tại Suối Giàng, Văn Chấn ghi nhận sản lượng tăng khoảng 11% so với trung bình các
+                    năm
+                    trước, nhờ điều kiện khí hậu thuận lợi và kỹ thuật chăm sóc được cải thiện. Ngoại hình búp trà năm
+                    nay
+                    nổi bật với kích thước lớn, thân búp chắc khỏe, lớp lông mao mịn phủ đều – yếu tố cho thấy chất
+                    lượng
+                    nguyên liệu cao. Đặc biệt, hồ sơ hương vị có sự chuyển dịch đáng chú ý, thiên nhiều về hương vani và
+                    các
+                    loại hoa rừng, tạo nên cấu trúc hương phức tạp hơn so với đặc tính chủ đạo của các mùa trước. Những
+                    thay đổi này không chỉ mở ra cơ hội sáng tạo sản phẩm mới mà còn đáng để các chuyên gia thẩm định kỹ
+                    lưỡng, phân tích sâu về tiềm năng thị trường và phát triển dòng trà cao cấp năm nay.
+                </p>
+                <a href="#"
+                   class="md:px-3 px-1 md:py-2 bg-[rgb(114,7,6)] flex items-center text-[#f9f4e8;] hover:bg-red-800 rounded-3xl font-bold uppercase text-[0.23rem] sm:text-xs md:text-[0.8rem] md:mb-6">
+                    Xem danh mục trà
+                    <svg class="w-2 md:w-3 md:w-16 h-2 ml-2" viewBox="0 0 80 20" xmlns="http://www.w3.org/2000/svg">
+                        <line x1="0" y1="10" x2="70" y2="10" stroke="white" stroke-width="2"/>
+                        <polyline points="64,6 70,10 64,14" fill="none" stroke="white" stroke-width="2"/>
+                    </svg>
+                </a>
+            </div>
+
+            <div class="flex items-end mt-6 md:mt-0">
+                <div class="relative z-10 flex flex-col justify-center h-full text-left text-[#f9f4e8;]">
+                    <div class="relative w-full h-32 sm:h-40 flex">
+                        <p class="text-[#f9f4e8;] md:ml-4 md:mr-4 md:text-[14px] text-[6px] mr-1">Cuộn xuống để khám
+                            phá</p>
+                        <div class="flex flex-col items-center mt-1">
+                            <div class="md:w-3 md:h-3 rounded-full border-2 border-[#ccc]"></div>
+                            <svg class="w-1 h-12 md:w-2 md:h-24 stroke-current text-[#f9f4e8;]" viewBox="0 0 10 120"
+                                 fill="none"
+                                 xmlns="http://www.w3.org/2000/svg">
+                                <line x1="5" y1="0" x2="5" y2="100" stroke="currentColor" stroke-width="1"
+                                      stroke-linecap="round"/>
+                                <path d="M1 100 L5 116 L9 100" stroke="currentColor" stroke-width="1"
+                                      stroke-linecap="round"
+                                      stroke-linejoin="round" fill="none"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<section id="section-1" class="bg-[#720706] text-[#f9f4e8;] py-24 px-6">
+    <div class=" wide2 mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-10 gap-10 items-start mb-12">
+            <div class="md:col-span-6">
+                <h2 class="text-4xl sm:text-6xl lg:text-7xl font-bold leading-tight uppercase mb-6 text-[#f9f4e8;]">
+                    Cách chúng tôi <br> <span class="block mt-6">hiểu về trà</span>
+                </h2>
+                <a href="#"
+                   class="inline-flex items-center bg-[#f9f4e8;] text-[#6d0e0a] font-semibold px-5 py-2 rounded-full uppercase text-[12px] hover:bg-gray-300 transition">
+                    Các dự án trà
+                    <svg class="w-12 md:w-16 h-3 ml-2" viewBox="0 0 80 20" xmlns="http://www.w3.org/2000/svg">
+                        <line x1="0" y1="10" x2="70" y2="10" stroke="rgb(114,7,6)" stroke-width="2"/>
+                        <polyline points="64,6 70,10 64,14" fill="none" stroke="rgb(114,7,6)" stroke-width="2"/>
+                    </svg>
+                </a>
+            </div>
+
+            <div class="md:col-span-4 text-[14.6px] leading-relaxed text-[#f9f4e8;]">
+                <p class="mb-4 text-justify">
+                    Dragon Tea Suối Giàng không chỉ xem trà là một thức uống truyền thống, mà là một phần không thể
+                    thiếu trong
+                    nhịp sống hiện đại.
+                    Trà vừa là nhịp cầu kết nối giữa con người, vừa là khoảnh khắc lắng đọng để nuông chiều bản thân,
+                    vừa là đại
+                    diện cho di sản địa phương bước ra sân khấu toàn cầu.
+                </p>
+                <p>
+                    Mục tiêu lớn nhất của Dragon Tea chính là mang tiêu chuẩn cao nhất của ngành trà thượng phẩm Việt
+                    Nam – với
+                    trọng tâm là dòng trà cổ thụ Suối Giàng – ra thế giới, khẳng định vị thế không thua kém bất cứ vùng
+                    trà danh
+                    tiếng nào trên bản đồ specialty tea quốc tế.
+                </p>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="relative group overflow-hidden">
+                <img src="./assets/Img/anh1.png" alt="Sản xuất"
+                     class="w-full h-80 object-cover group-hover:scale-105 transition">
+                <p class="absolute bottom-4 left-4 font-extrabold text-[25px] uppercase">Sản xuất</p>
+            </div>
+
+            <div class="relative group overflow-hidden">
+                <img src="./assets/Img/anh2.png" alt="Niên vụ trà"
+                     class="w-full h-80 object-cover group-hover:scale-105 transition">
+                <p class="absolute bottom-4 left-4 font-extrabold text-[25px] uppercase">Niên vụ trà</p>
+            </div>
+
+            <div class="relative group overflow-hidden">
+                <img src="./assets/Img/anh3.png" alt="Quà tặng trà"
+                     class="w-full h-80 object-cover group-hover:scale-105 transition">
+                <p class="absolute bottom-4 left-4 font-extrabold text-[25px] uppercase">Quà tặng trà</p>
+            </div>
+
+            <div class="relative group overflow-hidden">
+                <img src="./assets/Img/anh4.png" alt="Trà cho giới trẻ"
+                     class="w-full h-80 object-cover group-hover:scale-105 transition">
+                <p class="absolute bottom-4 left-4 font-extrabold text-[25px] uppercase">Trà cho giới trẻ</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="section-2" class="relative w-full bg-cover bg-center object-cover main-content object-center"
+         style="background-image: url('./assets/Img/anh-container.jpg')">
+    <div class="relative  wide2 mx-auto h-full flex flex-col justify-center">
+        <div class="max-w-3xl text-[#f9f4e8;]">
+            <h2 class="text-[56px] font-bold mb-12 uppercase">Vietnam Specialty Tea</h2>
+            <h3 class="md:text-[26px] font-extrabold mb-4 uppercase">Trà Shan Tuyết Cổ Thụ Suối Giàng</h3>
+            <p class="max-w-sm text-sm mb-6 font-semibold indent-10 text-justify">
+                Tôi đã đi qua 120 nước có trà trên thế giới, nhưng chưa thấy ở đâu có cây chè lâu năm như ở Suối Giàng.
+                Phải chăng đây là cội nguồn của cây chè? Trà ở đây độc đáo, trong bát nước trà xanh có đủ 18 vị
+                đâu đáng của trà trên thế giới. Những lời khen của Viện sĩ Viện Hàn lâm Khoa học Liên Xô
+                Konstantin Melitonovich Dzhemukhadze đối với Trà Shan Tuyết Cổ Thụ tại xã Suối Giàng (huyện Văn Chấn,
+                tỉnh Yên Bái) hoàn toàn không phải là một lời khen xã giao đơn thuần.
+            </p>
+            <a href="#"
+               class="inline-flex items-center px-4 py-2 rounded-full bg-[#f9f4e8;] text-[rgb(114,7,6)] font-bold uppercase text-[10px] hover:bg-gray-300 transition">
+                Khám phá vùng nguyên liệu
+                <svg class="w-12 md:w-16 h-3 ml-2 text-[rgb(114,7,6)]" viewBox="0 0 80 20"
+                     xmlns="http://www.w3.org/2000/svg">
+                    <line x1="0" y1="10" x2="70" y2="10" stroke="currentColor" stroke-width="2"/>
+                    <polyline points="64,6 70,10 64,14" fill="none" stroke="currentColor" stroke-width="2"/>
+                </svg>
+            </a>
+        </div>
+    </div>
+</section>
+
+<section class="relative w-full h-[542px] bg-cover bg-center"
+         style="background-image: url('./assets/Img/anh-category.png'); transform: scaleX(-1);">
+    <div class="absolute inset-0 bg-black/20"></div>
+
+    <div class="relative  mx-auto h-full flex flex-col justify-center items-end text-left wide2"
+         style="transform: scaleX(-1);">
+        <div class="max-w-[30rem] text-[#f9f4e8;] h-full flex flex-col justify-around">
+            <div>
+                <h2 class="text-3xl md:text-5xl font-bold mb-6 uppercase text-[rgb(114,7,6)]">
+                    ĐẠI DANH TRÀ VIỆT
+                </h2>
+                <p class="text-[14.6px] text-justify leading-relaxed mb-6">
+                    Với mục tiêu hướng tới sản xuất 100% trà thượng phẩm từ nguyên liệu lõi
+                    tại vùng trà Suối Giàng, chúng tôi đang bảo tồn và khai thác với phương
+                    châm bền vững và giữ nguyên đặc tính hoang dã của giống.
+                </p>
+            </div>
+            <div class="flex justify-end">
+                <a href="#"
+                   class="inline-flex items-center px-4 py-2 rounded-full bg-[#f9f4e8;] text-[rgb(114,7,6)] font-extrabold uppercase text-[8px] hover:bg-gray-300 transition">
+                    danh mục trà
+                    <svg class="w-12 md:w-16 h-3 ml-2 text-[rgb(114,7,6)]" viewBox="0 0 80 20"
+                         xmlns="http://www.w3.org/2000/svg">
+                        <line x1="0" y1="10" x2="70" y2="10" stroke="currentColor" stroke-width="2"/>
+                        <polyline points="64,6 70,10 64,14" fill="none" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="bg-[#6a0f0f] py-full">
+    <div class=" mx-auto wide">
+        <div class="grid md:grid-cols-2 items-center relative">
+            <div class="bg-[#fdfaec] pb-[31%] p-6 shadow">
+                <div class="w-[85%] p-[8%] flex flex-col items-center">
+                    <div>
+                        <h3 class="text-lg md:text-lg font-bold mb-4 text-[#720706]">Trà lên men chín :</h3>
+                        <p class="text-sm md:text-base leading-relaxed mb-6 text-[#720706] text-justify">
+                            Là trà đã trải qua quá trình ủ ướt để thúc đẩy lên men vi
+                            sinh nhanh chóng, tạo nên nội chất dày, mềm và ít chát.
+                            Nước pha có màu nâu đỏ sậm, trong, độ sánh vừa phải. Trên
+                            mũi: note mùi đất ẩm, gỗ cũ, hương thảo mộc nhẹ, đôi khi có
+                            chút mùi mạch nha. Trên vòm miệng: vị ngọt dịu xuất hiện
+                            nhanh, gần như không chát, hậu vị sạch, mượt, độ kéo dài
+                            trung bình. Phù hợp cho người mới uống, người tìm kiếm cảm
+                            giác êm ái, dễ chịu, hoặc sử dụng làm pairing với món ngọt,
+                            đồ hấp.
+                        </p>
+                    </div>
+                    <a href="#"
+                       class="inline-flex items-center px-4 py-1 rounded-full bg-[rgb(114,7,6)] text-[#f9f4e8;] font-bold uppercase text-[0.3rem] md:text-xs hover:bg-red-800 transition"
+                       style="font-size: 9px;">
+                        xem sản phẩm
+                        <svg class="w-12 md:w-16 h-3 ml-2" viewBox="0 0 80 20" xmlns="http://www.w3.org/2000/svg">
+                            <line x1="0" y1="10" x2="70" y2="10" stroke="white" stroke-width="2"/>
+                            <polyline points="64,6 70,10 64,14" fill="none" stroke="white" stroke-width="2"/>
+                        </svg>
+                    </a>
+
+                </div>
+            </div>
+
+            <div class="p-6 shadow flex flex-col pb-[31%] items-end">
+                <div class="w-[85%] p-[8%] flex flex-col items-center text-[#f9f4e8;]">
+                    <div>
+                        <h3 class="text-lg md:text-lg font-bold mb-4">Trà lên men chín :</h3>
+                        <p class="text-sm md:text-base leading-relaxed text-justify mb-6">
+                            Là trà đã trải qua quá trình ủ ướt để thúc đẩy lên men vi
+                            sinh nhanh chóng, tạo nên nội chất dày, mềm và ít chát.
+                            Nước pha có màu nâu đỏ sậm, trong, độ sánh vừa phải. Trên
+                            mũi: note mùi đất ẩm, gỗ cũ, hương thảo mộc nhẹ, đôi khi có
+                            chút mùi mạch nha. Trên vòm miệng: vị ngọt dịu xuất hiện
+                            nhanh, gần như không chát, hậu vị sạch, mượt, độ kéo dài
+                            trung bình. Phù hợp cho người mới uống, người tìm kiếm cảm
+                            giác êm ái, dễ chịu, hoặc sử dụng làm pairing với món ngọt,
+                            đồ hấp.
+                        </p>
+                    </div>
+                    <a href="#"
+                       class="inline-flex items-center px-4 py-1 rounded-full bg-[#f9f4e8;] text-[rgb(114,7,6)] font-bold uppercase text-[0.4rem] md:text-xs hover:bg-red-300 transition"
+                       style="font-size: 9px;">
+                        xem sản phẩm
+                        <svg class="w-12 md:w-16 h-3 ml-2" viewBox="0 0 80 20" xmlns="http://www.w3.org/2000/svg">
+                            <line x1="0" y1="10" x2="70" y2="10" stroke="rgb(114,7,6)" stroke-width="2"/>
+                            <polyline points="64,6 70,10 64,14" fill="none" stroke="rgb(114,7,6)" stroke-width="2"/>
+                        </svg>
+                    </a>
+
+                </div>
+            </div>
+
+            <div class="absolute inset-0 flex justify-center items-center pointer-events-none top-[33%] flex-col">
+                <div class="flex w-full items-center justify-between">
+                    <div class="mt-10 bg-[rgb(114,7,6)] flex justify-center w-[45%]">
+                        <div class="p-2 rounded-lg  flex items-center justify-center">
+                            <img src="./assets/Img/anh_nav4.jpg" alt="Trà"
+                                 class="w-[5rem] h-[5rem] object-cover rounded-xl shadow">
+                        </div>
+                        <div class="p-2 rounded-lg  flex items-center justify-center">
+                            <img src="./assets/Img/anh_nav5.jpg" alt="Trà"
+                                 class="w-[5rem] h-[5rem] object-cover rounded-xl shadow">
+                        </div>
+                        <div class="p-2 rounded-lg  flex items-center justify-center">
+                            <img src="./assets/Img/anh_nav6.png" alt="Trà"
+                                 class="w-[5rem] h-[5rem] object-cover rounded-xl shadow">
+                        </div>
+                    </div>
+                    <div class="flex justify-center bg-[#f9f4e8;] mt-10 w-[45%]">
+                        <div class="p-2 rounded-lg  flex items-center justify-center">
+                            <img src="./assets/Img/anh_nav.jpg" alt="Trà"
+                                 class="w-[5rem] h-[5rem] object-cover rounded-xl shadow">
+                        </div>
+                        <div class="p-2 rounded-lg  flex items-center justify-center">
+                            <img src="./assets/Img/anh_nav2.jpg" alt="Trà"
+                                 class="w-[5rem] h-[5rem] object-cover rounded-xl shadow">
+                        </div>
+                        <div class="p-2 rounded-lg  flex items-center justify-center">
+                            <img src="./assets/Img/anh_nav3.png" alt="Trà"
+                                 class="w-[5rem] h-[5rem] object-cover rounded-xl shadow">
+                        </div>
+                    </div>
+                </div>
+                <div class="absolute w-64 h-64 md:w-96 md:h-96 rounded-full border-[12px] border-black overflow-hidden">
+                    <div class="absolute left-0 top-0 w-1/2 h-full overflow-hidden">
+                        <img src="./assets/Img/anh_tra2.png" alt="Trà trái"
+                             class="w-full h-full object-cover -translate-x-[0] scale-110">
+                    </div>
+                    <div class="absolute right-0 top-0 w-1/2 h-full overflow-hidden">
+                        <img src="./assets/Img/anh_tra1.png" alt="Trà phải"
+                             class="w-full h-full object-cover -translate-x-[0] scale-110">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div>
+            <video class="w-auto min-w-full h-[20vh] video-bg" autoplay muted loop playsinline controls>
+                <source src="./assets/video/videoHeader.mp4" type="video/mp4">
+                Trình duyệt của bạn không hỗ trợ video.
+            </video>
+        </div>
+    </div>
+
+    </div>
+</section>
+<section class="relative w-full bg-cover bg-center">
+    <div class=" mx-auto">
+        <div class="absolute inset-0 bg-black"></div>
+
+        <div class="relative mx-auto py-6 px-4 flex box-border items-center justify-center overflow-y-hidden">
+            <div class="object-cover main-content object-center"
+                 style="background-image: url('./assets/Img/anh16.png')">
+                <div class="wide2 mx-auto ">
+                    <div class="max-w-4xl text-[#f9f4e8;] py-10">
+                        <h2 class="text-3xl md:text-[28px] font-bold mb-5 uppercase indent-5">mô hình trà cho giới trẻ -
+                            Hà Nội
+                        </h2>
+                        <p class="text-sm sm:text-base md:text-base leading-relaxed mb-6 indent-10 text-justify sm:indent-6">
+                            Tại số 112 Cầu Gỗ, Hoàn Kiếm, Dragon Tea mang đến một mô hình trà hoàn toàn mới cho giới trẻ
+                            – nơi trà
+                            không chỉ là thức uống, mà là một cuộc phiêu lưu vị giác và câu chuyện văn hoá. Lấy cảm hứng
+                            từ những
+                            bánh
+                            trà
+                            lên men sống, trà lên men chín, Dragon Tea kết hợp kỹ thuật pha chế hiện đại, tạo ra các món
+                            trà sữa,
+                            cold
+                            brew,
+                            trà hoa quả, trà thảo mộc tinh tế, mang tinh thần specialty. Không gian quán hiện đại, tinh
+                            giản nhưng
+                            giàu
+                            cảm
+                            xúc, nơi mọi chi tiết từ ly tách, ánh sáng đến cách phục vụ đều kể chuyện. Dragon Tea không
+                            dành cho số
+                            đông
+                            vội
+                            vã – nó dành cho những tâm hồn tò mò, yêu trải nghiệm, muốn tìm về những giá trị bản địa
+                            được tái hiện
+                            bằng
+                            một
+                            ngôn ngữ trẻ trung, phá cách nhưng vẫn giữ trọn chiều sâu. Uống trà ở đây, là uống một câu
+                            chuyện.
+                        </p>
+                        <a href="#"
+                           class="inline-flex items-center px-4 py-2 rounded-full bg-[#f9f4e8;] text-[rgb(114,7,6)] font-extrabold uppercase md:text-[0.57rem] hover:bg-gray-300 transition">
+                            CỬA HÀNG TRÀ CHO GIỚI TRẺ
+                            <svg class="w-12 md:w-16 h-3 ml-2 text-[rgb(114,7,6)]" viewBox="0 0 80 20"
+                                 xmlns="http://www.w3.org/2000/svg">
+                                <line x1="0" y1="10" x2="70" y2="10" stroke="currentColor" stroke-width="2"/>
+                                <polyline points="64,6 70,10 64,14" fill="none" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="bg-[rgb(114,7,6)] text-white px-10 py-12">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-start gap-6 ">
+
+        <div class="flex justify-center ">
+            <img src="./assets/Img/anh6.jpg" alt="Hái chè" class="rounded-md object-cover w-[392.95px] h-[397.067px]">
+        </div>
+
+        <div class="w-full md:w-2/3 text-justify text-[14.7px] flex flex-col items-end">
+            <p class="indent-10">
+                Vào thời điểm tháng 12 năm 2023, chúng tôi đã phối hợp cùng Bệnh viện Đa khoa Hữu nghị 103
+                (thành phố Yên Bái) thực hiện một khảo sát có tên “Tác động của thói quen tiêu thụ trà cổ thụ hằng ngày
+                đối với sức khoẻ con người”. Khảo sát bao gồm hai phần: nghiên cứu trên dữ liệu bệnh án từ năm 2005
+                đến cuối 2023 tại bệnh viện, kết hợp các dữ liệu thực địa thu được từ hoạt động khám chữa bệnh cộng
+                đồng tại xã Suối Giàng và các vùng lân cận.
+            </p>
+            <p class="mt-0">
+                Kết quả phân tích mang đến một phát hiện được xem như “kỳ tích sinh học”: tỉ lệ ung thư ở người dân địa
+                phương cực kỳ thấp, đặc biệt là các dạng ung thư có liên quan đến những cơ chế mà hợp chất sinh học
+                trong trà có thể tác động (chẳng hạn như ung thư gan, dạ dày, ruột). Gần 95% người được khảo sát chia
+                sẻ rằng họ có thói quen uống trà cổ thụ hằng ngày hoặc tiêu thụ trà lâu dài trong nhiều thập kỷ. Các báo
+                cáo sức khoẻ cũng chỉ ra rằng nhóm polyphenol chính có trong trà, gồm Catechin (C), Gallocatechin
+                (GC), Epicatechin (EC), Epigallocatechin (EGC), đã tạo ra một loạt tác động sinh học tích cực, từ chống
+                oxy hoá mạnh, kháng viêm, điều hoà chuyển hoá, đến hỗ trợ giảm nguy cơ phát triển tế bào ác tính. Đáng
+                chú ý, tỉ lệ người dân đạt tuổi thọ 80–90 tuổi tại đây cao hơn đáng kể so với mặt bằng chung.
+            </p>
+            <p>
+                Những kết quả này không chỉ khẳng định vai trò của trà cổ thụ như một nguồn thực phẩm – dược liệu
+                quý, mà còn nhấn mạnh tầm quan trọng của việc bảo tồn và phát triển những quần thể trà cổ thụ tự
+                nhiên. Với hàm lượng nội chất sinh học vượt trội do sinh trưởng hoang dã trên núi cao, các giống trà
+                Shan
+                Tuyết cổ thụ tại Suối Giàng xứng đáng được nâng tầm giá trị, trở thành một biểu tượng đặc sản không chỉ
+                của Việt Nam mà còn có tiềm năng vươn ra quốc tế. Đây cũng chính là động lực thôi thúc chúng tôi cam
+                kết đầu tư, nghiên cứu và phát triển bền vững cho ngành trà Việt Nam, với trọng tâm là vùng Suối Giàng –
+                mảnh đất của những cây trà huyền thoại.
+            </p>
+
+            <div>
+                <a href="#"
+                   class="inline-flex items-center px-4 py-2 rounded-full bg-[#f9f4e8;] text-[rgb(114,7,6)] font-extrabold uppercase md:text-[0.57rem] hover:bg-gray-300 transition mt-6">
+                    xem chi tiết
+                    <svg class="w-12 md:w-16 h-3 ml-2 text-[rgb(114,7,6)]" viewBox="0 0 80 20"
+                         xmlns="http://www.w3.org/2000/svg">
+                        <line x1="0" y1="10" x2="70" y2="10" stroke="currentColor" stroke-width="2"/>
+                        <polyline points="64,6 70,10 64,14" fill="none" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+<div class="container_7 bg-black">
+    <div class="wide video1">
+        <div class="video1_item">
+            <video style="width: 100%;" controls autoplay muted src="./assets/video/videoHeader.mp4"></video>
+            <div class="wide video1_conten">
+                <div class="left">
+
+                    <div class="link">
+                        <a href="#"
+                           class="inline-flex items-center px-4 py-2 rounded-full bg-[#f9f4e8;] text-[rgb(114,7,6)] font-extrabold uppercase md:text-[0.6rem] hover:bg-gray-300 transition mt-6">
+                            xem chi tiết
+                            <svg class="w-12 md:w-16 h-3 ml-2 text-[rgb(114,7,6)]" viewBox="0 0 80 20"
+                                 xmlns="http://www.w3.org/2000/svg">
+                                <line x1="0" y1="10" x2="70" y2="10" stroke="currentColor" stroke-width="2"/>
+                                <polyline points="64,6 70,10 64,14" fill="none" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="right">
+                    <span>Nơi văn hóa trà cổ được tôn vinh và phát triển</span>
+                    <h3>tổ hợp nghỉ dưỡng trà di sản</h3>
+                    <p>
+                        Tổ hợp sinh thái, nông nghiệp, du lịch kết hợp với văn hoá trà cổ thụ, quy mô rộng lớn
+                        và đa dạng về trải nghiệm. Các phân khu trong tổ hợp sinh thái bao gồm vùng nguyên
+                        liệu trà di sản, trang trại vĩnh cửu, khu nghỉ dưỡng trên mây, mô hình giải trí, trị liệu, ẩm
+                        thực, sẽ ra mắt trong thời gian sắp tới.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+    <div class="wide video1">
+        <div class="video1_item">
+            <video style="width: 100%;" controls autoplay muted src="./assets/video/videoHeader.mp4"></video>
+            <div class="wide video1_conten">
+                <div class="left">
+
+                    <div class="link">
+                        <a href="#"
+                           class="inline-flex items-center px-4 py-2 rounded-full bg-[#f9f4e8;] text-[rgb(114,7,6)] font-extrabold uppercase md:text-[0.6rem] hover:bg-gray-300 transition mt-6">
+                            đôi nét về chúng tôi
+                            <svg class="w-12 md:w-16 h-3 ml-2 text-[rgb(114,7,6)]" viewBox="0 0 80 20"
+                                 xmlns="http://www.w3.org/2000/svg">
+                                <line x1="0" y1="10" x2="70" y2="10" stroke="currentColor" stroke-width="2"/>
+                                <polyline points="64,6 70,10 64,14" fill="none" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="right">
+                    <span>A Journey Led by the Founder</span>
+                    <h3>BÁC SĨ - NGUYỄN CÔNG HÂN</h3>
+                    <p>
+                        Nhà sáng lập thương hiệu trà Dragon Tea Suối Giàng, CTHĐQT - HYH GROUP
+                        Hành trình đưa thương hiệu trà cổ thụ từ vùng cao Tây Bắc vươn mình ra thế giới,
+                        bắt nguồn từ những phát hiện khoa học - y học kỳ tích.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+<section class="bg-[#6d0e0a] text-[#f9f4e8] py-8 px-4">
+    <div class=" mx-auto max-w-full sm:max-w-2xl md:max-w-4xl lg:max-w-[1290px]">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+            <div class="relative group overflow-hidden">
+                <img src="./assets/Img/anh_nav3.png" alt="Chuyên ngành"
+                     class="w-full h-64 sm:h-80 md:h-96 lg:h-[480px] object-cover transition-transform duration-300 group-hover:scale-105">
+                <p class="absolute bottom-4 left-1/2 transform -translate-x-1/2 font-extrabold text-lg sm:md:text-2xl lg:text-[25px] uppercase flex items-center gap-2 w-full justify-around">
+                    Chuyên ngành
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                         stroke="currentColor" class="w-6 h-6">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                              d="M17.25 8.25 21 12m0 0-3.75 3.75M21 12H3"/>
+                    </svg>
+                </p>
+            </div>
+
+            <div class="relative group overflow-hidden">
+                <img src="./assets/Img/anh9.jpg" alt="Tin tức & sự kiện"
+                     class="w-full h-64 sm:h-80 md:h-96 lg:h-[480px] object-cover transition-transform duration-300 group-hover:scale-105">
+                <p class="absolute bottom-4 left-1/2 transform -translate-x-1/2 font-extrabold text-lg sm:md:text-2xl lg:text-[25px] uppercase flex items-center gap-2 w-full justify-around">
+                    Tin tức & sự kiện
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                         stroke="currentColor" class="w-6 h-6">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                              d="M17.25 8.25 21 12m0 0-3.75 3.75M21 12H3"/>
+                    </svg>
+                </p>
+            </div>
+
+            <div class="relative group overflow-hidden">
+                <img src="./assets/Img/anh10.jpg" alt="Hoạt động xã hội"
+                     class="w-full h-64 sm:h-80 md:h-96 lg:h-[480px] object-cover transition-transform duration-300 group-hover:scale-105">
+                <p class="absolute bottom-4 left-1/2 transform -translate-x-1/2 font-extrabold text-lg sm:md:text-2xl lg:text-[25px] uppercase flex items-center gap-2 w-full justify-around">
+                    Hoạt động xã hội
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                         stroke="currentColor" class="w-6 h-6">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                              d="M17.25 8.25 21 12m0 0-3.75 3.75M21 12H3"/>
+                    </svg>
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="bg-[#6d0e0a] text-[#f9f4e8] pb-1 px-4">
+    <div class="wide mx-auto max-w-full lg:max-wide">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
+            <div class="relative group overflow-hidden border-[4px] sm:border-[6px] lg:border-[8px] border-[#000] border-l-0 lg:border-l-0">
+                <img src="./assets/Img/anh11.jpg" alt="Sản xuất"
+                     class="w-full h-64 sm:h-80 lg:h-[348px] object-cover transition-transform duration-300 group-hover:scale-105">
+            </div>
+
+            <div class="relative group overflow-hidden border-[4px] sm:border-[6px] lg:border-[8px] border-[#000]">
+                <img src="./assets/Img/anh12.jpg" alt="Niên vụ trà"
+                     class="w-full h-64 sm:h-80 lg:h-[348px] object-cover transition-transform duration-300 group-hover:scale-105">
+            </div>
+
+            <div class="relative group overflow-hidden border-[4px] sm:border-[6px] lg:border-[8px] border-[#000]">
+                <img src="./assets/Img/anh13.jpg" alt="Quà tặng trà"
+                     class="w-full h-64 sm:h-80 lg:h-[348px] object-cover transition-transform duration-300 group-hover:scale-105">
+            </div>
+
+            <div class="relative group overflow-hidden border-[4px] sm:border-[6px] lg:border-[8px] border-[#000] border-r-0 lg:border-r-0">
+                <img src="./assets/Img/anh14.jpg" alt="Quà tặng trà"
+                     class="w-full h-64 sm:h-80 lg:h-[348px] object-cover transition-transform duration-300 group-hover:scale-105">
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<footer class="bg-[#6d0e0a] text-[#f9f4e8;] text-center pb-[6rem]">
+    <div class="w-4/6 border-t border-[#ccc]"></div>
+    <div class="wide border-b border-[#ccc] mx-auto flex">
+        <div class="p-[5rem] pb-[2rem] w-1/2 border-r border-[#ccc]">
+            <div class="flex items-center">
+                <img class="w-[102px] h-[120px] mr-4" src="./assets/Img/logo.png" alt="logo">
+                <div class="flex flex-col items-center text-3xl font-bold">
+                    <span>Dragon Tea</span>
+                    <span>Suoi Giang</span>
+                </div>
+            </div>
+            <div>
+                <h2
+                        class="text-1xl sm:text-1xl text-left lg:font-bold leading-tight uppercase mb-6 text-[#f9f4e8;] mt-6">
+                    CÔNG TY CỔ PHẦN DRAGON TEA SUỐI GIÀNG</h2>
+                <ul class="text-left text-justify ml-6">
+                    <li class="list-disc">Số ĐKKD 0109887735 do Sở Kế hoạch và đầu tư TP Hà Nội cấp
+                        lần đầu ngày 14/01/2022, thay đổi lần thứ 5 ngày 21/08/2024
+                    </li>
+                    <li class="list-disc py-2"><span class="font-bold text-lg">Địa chỉ:</span> Số 68-72 đường Tây Mỗ, Tổ
+                        dân phố
+                        Phượng,
+                        Phường
+                        Tây Mỗ, Quận Nam Từ Liêm, Thành phố Hà Nội, Việt Nam
+                    </li>
+                    <li class="list-disc"><span class="font-bold text-lg">Hotline:</span> 1900 2323 93</li>
+                    <li class="list-disc py-2"><span class="font-bold text-lg">Email:</span> legals@hyh.com.vn</li>
+                </ul>
+            </div>
+        </div>
+        <div class="w-1/2">
+            <div class="mb-6 p-[5rem] pb-0 relative">
+                <h2 class="text-1xl sm:text-1xl text-left lg:font-bold leading-tight uppercase text-[#f9f4e8;] mb-6">
+                    CHÍNH SÁCH CHUNG</h2>
+                <ul class="text-left text-justify ml-6">
+                    <li class="list-disc font-bold">Chính sách bảo mật</li>
+                    <li class="list-disc font-bold">Chính sách kiểm hàng</li>
+                    <li class="list-disc font-bold">Chính sách chung</li>
+                    <li class="list-disc font-bold">Chính sách vận chuyển và giao nhận</li>
+                    <li class="list-disc font-bold">Chính sách đổi trả hàng</li>
+                    <li class="list-disc font-bold">Cam kết</li>
+                    <li class="list-disc font-bold">Các hình thức đặt hàng và thanh toán</li>
+                    <li class="list-disc font-bold">Điều khoản mua hàng</li>
+                </ul>
+                <div class="absolute top-[30%] right-[10%]">
+                    <img class="w-[214px] h-[81px]" src="./assets/Img/anh_banquyen.png" alt="">
+                </div>
+            </div>
+            <div class="w-3/4 border-t border-[#ccc]"></div>
+            <div class="px-[5rem] py-[3rem]">
+                <h2
+                        class="text-1xl sm:text-1xl text-left lg:text-lg font-bold leading-tight uppercase text-[#f9f4e8;] ml-6 mb-4">
+                    LIÊN HỆ VỚI CHÚNG TÔI</h2>
+                <div class="px-6 rounded-full w-4/5 relative flex items-center">
+                    <input type="text" placeholder="nhập email"
+                           class="px-4 py-4 w-full font-roboto rounded-full text-[rgb(114,7,6)] placeholder-[rgb(114,7,6)]">
+                    <img class="w-[37px] absolute right-[8%]" src="./assets/Img/buton.svg" alt="">
+                </div>
+            </div>
+            <div class="flex p-4 bg-[#842727]">
+                <h2 class="text-1xl sm:text-1xl text-left lg:text-lg font-bold leading-tight uppercase text-[#f9f4e8;] mr-4">
+                    theo dõi chúng tôi</h2>
+                <img class="h-[35px] mr-4" src="./assets/Img/inta.png" alt="">
+                <img class="h-[35px] mr-4" src="./assets/Img/face.svg" alt="">
+                <img class="h-[35px] mr-4" src="./assets/Img/tiktok.png" alt="">
+                <img class="h-[35px] mr-4" src="./assets/Img/youtobe.png" alt="">
+                <img class="h-[35px] mr-4" src="./assets/Img/icon_p.svg" alt="">
+            </div>
+        </div>
+    </div>
+</footer>
+<script>
+    function changeView() {
+        const screenWidth = window.innerWidth;
+        const viewportMeta = document.getElementById('customViewport');
+        const elBody = document.querySelector('body');
+        let scale = 1.0;
+        let viewportWidth = 'device-width';
+        const fixedLayoutWidth = 1024;
+
+        if (screenWidth < 768) {
+            elBody.setAttribute('data-size', 'mobile');
+            scale = 0.4;
+            viewportWidth = fixedLayoutWidth;
+        } else if (screenWidth >= 768 && screenWidth <= 1024) {
+            elBody.setAttribute('data-size', 'tablet');
+            scale = 0.75;
+            viewportWidth = fixedLayoutWidth;
+        } else if (screenWidth > 1024 && screenWidth <= 1366) {
+            elBody.setAttribute('data-size', 'laptop');
+            scale = 0.9;
+            viewportWidth = fixedLayoutWidth;
+        } else {
+            elBody.setAttribute('data-size', 'desktop');
+            scale = 1.0;
+            viewportWidth = 'device-width';
+        }
+        viewportMeta.setAttribute('content', `width=${viewportWidth}, initial-scale=${scale}, maximum-scale=${scale}, minimum-scale=${scale}`);
+    }
+    document.addEventListener('DOMContentLoaded', function () {
+        changeView();
+    });
+</script>
+</body>
+
+</html>
