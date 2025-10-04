@@ -8,11 +8,6 @@
   height: 745px;
 }
 
-@media screen and (max-width: 1366px) {
-  .main-content {
-    width: 100%;
-  }
-}
 .container_7 {
   background-color: var(--balck);
   display: flex;
@@ -109,12 +104,6 @@ body {
   background-repeat: no-repeat;
 }
 
-@media screen and (max-width: 1366px) {
-  .main-content {
-    width: 100%;
-    background-position: center 100px;
-  }
-}
 #section-2 {
   height: 568px;
 }/*# sourceMappingURL=style.css.map */
